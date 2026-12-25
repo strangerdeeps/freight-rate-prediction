@@ -1,0 +1,8 @@
+train,test,model,MAE,MAPE,MedAPE
+months 1-4,months 5-6,baseline,206.18,11.01,7.05
+months 1-4,months 5-6,model,92.29,3.89,1.35
+months 1-6,months 7-8,baseline,222.73,10.11,6.7
+months 1-6,months 7-8,model,110.46,4.8,2.25
+months 1-8,months 9-10,baseline,229.1,10.49,6.8
+months 1-8,months 9-10,model,101.11,4.45,1.68
+"months 1-8, 8 cities removed","months 9-10, those cities",model,106.04,4.1,1.85
